@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CSS Report | Fake News Detection System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white !important; }
+      .report-card { box-shadow: none !important; border: 0 !important; }
+      a { color: inherit !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased">
+  <header class="no-print sticky top-0 z-10 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+      <a href="#top" class="font-bold tracking-tight text-blue-800">Fake News Detection System</a>
+      <div class="flex items-center gap-3">
+        <a href="#contents" class="hidden text-sm font-medium text-slate-600 hover:text-blue-700 sm:inline">Contents</a>
+        <button onclick="window.print()" class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:py-12">
+    <article class="report-card overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-900/5">
+      <section class="bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 px-7 py-14 text-white sm:px-12">
+        <p class="text-sm font-bold uppercase tracking-[0.22em] text-blue-200">Technical Report</p>
+        <h1 class="mt-5 max-w-3xl text-4xl font-extrabold leading-tight sm:text-5xl">Tailwind CSS</h1>
+        <p class="mt-3 text-xl font-semibold text-blue-100">Frontend Styling Report</p>
+        <div class="mt-8 h-1 w-20 rounded bg-cyan-300"></div>
+        <p class="mt-6 text-lg text-white/90">Project: Fake News Detection System</p>
+        <p class="mt-2 text-sm text-blue-100">Supporting report on frontend design and styling</p>
+      </section>
+
+      <section class="grid gap-4 border-b border-slate-200 bg-slate-50 p-6 sm:grid-cols-3 sm:p-8">
+        <div><p class="text-xs font-bold uppercase tracking-wider text-slate-500">Project area</p><p class="mt-1 font-semibold">Frontend interface</p></div>
+        <div><p class="text-xs font-bold uppercase tracking-wider text-slate-500">Framework</p><p class="mt-1 font-semibold">Tailwind CSS</p></div>
+        <div><p class="text-xs font-bold uppercase tracking-wider text-slate-500">Report purpose</p><p class="mt-1 font-semibold">Explain styling and integration</p></div>
+      </section>
+
+      <div class="p-6 sm:p-12">
+        <nav id="contents" class="mb-12 rounded-xl border border-slate-200 bg-slate-50 p-5">
+          <h2 class="font-bold text-slate-900">Contents</h2>
+          <ol class="mt-3 grid gap-2 text-sm text-blue-700 sm:grid-cols-2">
+            <li><a class="hover:underline" href="#intro">1. Introduction</a></li>
+            <li><a class="hover:underline" href="#what">2. What is Tailwind CSS?</a></li>
+            <li><a class="hover:underline" href="#why">3. Why it suits this project</a></li>
+            <li><a class="hover:underline" href="#application">4. Application in the system</a></li>
+            <li><a class="hover:underline" href="#responsive">5. Responsive design</a></li>
+            <li><a class="hover:underline" href="#integration">6. HTML and backend integration</a></li>
+            <li><a class="hover:underline" href="#accessibility">7. Accessibility and responsible use</a></li>
+            <li><a class="hover:underline" href="#testing">8. Testing considerations</a></li>
+            <li><a class="hover:underline" href="#limitations">9. Limitations</a></li>
+            <li><a class="hover:underline" href="#conclusion">10. Conclusion</a></li>
+          </ol>
+        </nav>
+
+        <section id="intro" class="scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">1. Introduction</h2>
+          <p class="mt-4 leading-8 text-slate-600">This report describes how Tailwind CSS can be used to style the frontend of the Fake News Detection System. The project is intended to accept news text from a user and display an indicative classification produced by a machine-learning model. Tailwind CSS supports the visual presentation of that workflow. It does not perform news classification; prediction remains the responsibility of the connected backend model.</p>
+        </section>
+
+        <section id="what" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">2. What is Tailwind CSS?</h2>
+          <p class="mt-4 leading-8 text-slate-600">Tailwind CSS is a utility-first CSS framework. It provides small utility classes for common styling tasks such as spacing, colour, typography, borders, layout, sizing and responsive behaviour. Developers apply these classes directly to HTML elements to build a consistent interface without writing a separate CSS rule for every element.</p>
+        </section>
+
+        <section id="why" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">3. Why Tailwind CSS is suitable for this project</h2>
+          <ul class="mt-4 list-disc space-y-3 pl-6 leading-7 text-slate-600">
+            <li><strong class="text-slate-800">Consistent design:</strong> utility combinations help keep buttons, forms, cards and headings visually consistent.</li>
+            <li><strong class="text-slate-800">Responsive layouts:</strong> breakpoint utilities adapt the interface to mobile, tablet and desktop screens.</li>
+            <li><strong class="text-slate-800">Rapid development:</strong> spacing, colours and layout can be adjusted directly while building the HTML.</li>
+            <li><strong class="text-slate-800">Maintainability:</strong> reusable component patterns make the interface easier to update.</li>
+            <li><strong class="text-slate-800">Clear user experience:</strong> styles can distinguish the article input, submission action, prediction output and caution messages.</li>
+          </ul>
+        </section>
+
+        <section id="application" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">4. Application to the Fake News Detection System</h2>
+          <p class="mt-4 leading-8 text-slate-600">The intended project workflow includes article text input, preprocessing, model prediction and result presentation. Tailwind CSS supports the presentation layer of this workflow.</p>
+          <div class="mt-5 overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full min-w-[620px] border-collapse text-left text-sm">
+              <thead class="bg-blue-50 text-blue-950">
+                <tr><th class="p-3 font-bold">Interface element</th><th class="p-3 font-bold">Example Tailwind utilities</th><th class="p-3 font-bold">Purpose</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-semibold text-slate-800">Page container</td><td class="p-3 font-mono text-xs">mx-auto, max-w-7xl, px-4</td><td class="p-3">Aligns content and improves readability.</td></tr>
+                <tr><td class="p-3 font-semibold text-slate-800">Page heading</td><td class="p-3 font-mono text-xs">text-3xl, font-bold</td><td class="p-3">Creates visual hierarchy.</td></tr>
+                <tr><td class="p-3 font-semibold text-slate-800">Article text area</td><td class="p-3 font-mono text-xs">w-full, rounded-xl, border, p-4</td><td class="p-3">Provides a clear text-entry area.</td></tr>
+                <tr><td class="p-3 font-semibold text-slate-800">Submit button</td><td class="p-3 font-mono text-xs">bg-blue-600, text-white, rounded-lg</td><td class="p-3">Highlights the main user action.</td></tr>
+                <tr><td class="p-3 font-semibold text-slate-800">Prediction panel</td><td class="p-3 font-mono text-xs">rounded-xl, border, p-4</td><td class="p-3">Separates model output from input.</td></tr>
+                <tr><td class="p-3 font-semibold text-slate-800">Responsive layout</td><td class="p-3 font-mono text-xs">grid, md:grid-cols-2, gap-6</td><td class="p-3">Adapts content to screen width.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="responsive" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">5. Responsive design</h2>
+          <p class="mt-4 leading-8 text-slate-600">A responsive interface should remain usable on different screen sizes. Tailwind CSS supports breakpoint prefixes such as <code class="rounded bg-slate-100 px-1.5 py-0.5 text-sm text-blue-800">sm:</code>, <code class="rounded bg-slate-100 px-1.5 py-0.5 text-sm text-blue-800">md:</code> and <code class="rounded bg-slate-100 px-1.5 py-0.5 text-sm text-blue-800">lg:</code>. A single-column layout can be used on smaller screens, while a two-column layout can be enabled on wider screens. Text areas and buttons should remain easy to use on touch devices.</p>
+        </section>
+
+        <section id="integration" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">6. Integration with HTML and the detection backend</h2>
+          <p class="mt-4 leading-8 text-slate-600">Tailwind CSS styles the HTML interface but does not run the machine-learning model. The frontend needs a backend endpoint, for example one implemented with Flask or Django, to receive submitted article text, call the trained classifier and return a prediction. JavaScript can send the text to that endpoint and display the response. A confidence value should only be shown if the backend supplies a meaningful, supported value.</p>
+          <div class="mt-5 rounded-xl bg-slate-950 p-5 text-sm text-blue-100">
+            <p class="mb-2 text-xs font-bold uppercase tracking-wider text-blue-300">Example HTML element</p>
+            <pre class="overflow-x-auto"><code>&lt;textarea
+  class="w-full rounded-xl border border-slate-300
+         p-4 focus:ring-2 focus:ring-blue-500"&gt;
+&lt;/textarea&gt;</code></pre>
+          </div>
+        </section>
+
+        <section id="accessibility" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">7. Accessibility and responsible presentation</h2>
+          <ul class="mt-4 list-disc space-y-3 pl-6 leading-7 text-slate-600">
+            <li>Use visible labels for the article input and meaningful text for action buttons.</li>
+            <li>Maintain sufficient colour contrast and do not rely on colour alone to communicate a prediction.</li>
+            <li>Show clear validation messages when input is empty or invalid.</li>
+            <li>Present the output as an indicative model prediction, not as proof that a news claim is true or false.</li>
+            <li>Remind users to consult reliable, independent sources for important claims.</li>
+          </ul>
+        </section>
+
+        <section id="testing" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">8. Testing considerations</h2>
+          <p class="mt-4 leading-8 text-slate-600">The interface should be checked with normal, blank, short and long article text; repeated submissions; keyboard navigation; and different viewport sizes. These are testing considerations. Actual test outcomes and screenshots should be added after testing the implemented website.</p>
+        </section>
+
+        <section id="limitations" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">9. Limitations</h2>
+          <ul class="mt-4 list-disc space-y-3 pl-6 leading-7 text-slate-600">
+            <li>Tailwind CSS is a styling framework and does not detect fake news.</li>
+            <li>A polished interface cannot compensate for limitations in the dataset, model or evaluation process.</li>
+            <li>The supplied project report does not provide verified numerical model performance results.</li>
+            <li>Screenshots and implementation evidence should be added only after they have been captured from the actual project.</li>
+          </ul>
+        </section>
+
+        <section id="conclusion" class="mt-10 scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-blue-950">10. Conclusion</h2>
+          <p class="mt-4 leading-8 text-slate-600">Tailwind CSS can support a clean, responsive and consistent frontend for the Fake News Detection System. It can style the article input form, navigation, buttons, status messages and prediction display across different devices. The actual classification must be performed by the project's machine-learning backend. The interface should communicate uncertainty clearly and remind users that automated predictions are decision-support information rather than definitive fact-checks.</p>
+        </section>
+
+        <section class="mt-10 rounded-xl border border-blue-200 bg-blue-50 p-6">
+          <h2 class="text-xl font-extrabold text-blue-950">Appendix: Evidence to add</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-6 leading-7 text-slate-700">
+            <li>Screenshot of the completed home page.</li>
+            <li>Screenshot of the article input and submission interface.</li>
+            <li>Screenshot showing a real response from the connected backend.</li>
+            <li>Relevant HTML, Tailwind build configuration and integration code.</li>
+            <li>Test cases and observed outcomes from the implemented interface.</li>
+          </ul>
+        </section>
+
+        <footer class="mt-12 border-t border-slate-200 pt-6 text-sm text-slate-500">
+          <p>Tailwind CSS Report — Fake News Detection System</p>
+          <p class="mt-1">Prepared as a supporting project document. Add your name, institution and verified implementation evidence where required.</p>
+        </footer>
+      </div>
+    </article>
+    <p class="no-print py-6 text-center text-xs text-slate-500">Tip: Use “Print / Save PDF” to export a PDF copy from your browser.</p>
+  </main>
+</body>
+</html>
